@@ -12,7 +12,7 @@ body{margin:0;background:#101010;color:#f4f2e9;font-family:"Helvetica Neue",Aria
 main{width:92%;max-width:1800px;margin:auto;min-height:100svh;display:flex;flex-direction:column;padding:3vh 0 6vh}
 h1{font-size:min(11.1vw,217px);font-weight:700;letter-spacing:-.056em;line-height:.94;margin:auto 0;padding:5vh 0 9vh;text-transform:uppercase}
 nav{border-bottom:1px solid #686762}
-a,summary{border-top:1px solid #686762;display:grid;grid-template-columns:7% 1fr 24% 10%;align-items:center;font-weight:500;text-transform:uppercase;font-size:clamp(24px,6.55vw,128px);letter-spacing:-.043em;color:inherit;text-decoration:none;cursor:pointer;min-height:18svh;padding:.3em 0;transition:color .2s}
+nav>a,summary{border-top:1px solid #686762;display:grid;grid-template-columns:7% 1fr 24% 10%;align-items:center;font-weight:500;text-transform:uppercase;font-size:clamp(24px,6.55vw,128px);letter-spacing:-.043em;color:inherit;text-decoration:none;cursor:pointer;min-height:18svh;padding:.3em 0;transition:color .2s}
 summary{list-style:none}
 summary::-webkit-details-marker{display:none}
 .num{font:clamp(12px,1vw,18px) monospace;letter-spacing:0;color:#bab9b3}
@@ -25,12 +25,13 @@ details[open] .icon{transform:rotate(45deg)}
 p{margin:0 7% 3rem;max-width:48ch;font-size:clamp(18px,2vw,30px);line-height:1.45;color:#dedcd5}
 @media(max-width:720px){
 h1{font-size:19vw;max-width:6em;line-height:.89;padding:6vh 0 9vh}
-a,summary{font-size:8.4vw;grid-template-columns:10% 1fr 12%;min-height:15svh}
+nav>a,summary{font-size:8.4vw;grid-template-columns:10% 1fr 12%;min-height:15svh}
 svg:not(.icon){display:none}
 .icon{width:70%}
 p{margin:0 4% 2rem 10%}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none}}
+p a{display:inline-block;margin-top:.65em;color:#ff805d;text-underline-offset:.18em}
 </style>
 </head>
 <body>
@@ -80,7 +81,10 @@ p{margin:0 4% 2rem 10%}
 <ellipse cx="120" cy="50" rx="76" ry="28" transform="rotate(16 120 50)"/>
 </svg>
 <svg class="icon" viewBox="0 0 40 40" aria-hidden="true" stroke="currentColor" stroke-width="3" fill="none"><path d="M3 20H37M20 3V37"/></svg></summary>
-<p>Phenomenology, hermeneutics, Nietzsche and Gadamer.</p>
+<p><strong>Kierkegaard and Moments of Authenticity</strong><br>
+Master’s thesis in philosophy<br>
+University of Oslo, 2005 · 73 pages<br>
+<a href="https://bibsys-k.primo.exlibrisgroup.com/discovery/fulldisplay?context=L&amp;vid=47BIBSYS_UBO:UIO&amp;search_scope=MyInst_and_CI&amp;tab=default_slot&amp;lang=no&amp;docid=alma990809001274702204">University Library ↗</a></p>
 </details>
 <details>
 <summary><span class="num">03</span><span>Music</span>
